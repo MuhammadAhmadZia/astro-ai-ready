@@ -1,0 +1,58 @@
+{
+  "name": "astro-ai-ready",
+  "version": "0.1.0",
+  "description": "Astro integration that generates llms.txt and llms-full.txt from your built pages, so ChatGPT, Claude, Perplexity and other AI agents can read your site. Zero config, zero dependencies, works with any Astro static or hybrid site.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "peerDependencies": {
+    "astro": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "astro": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "astro",
+    "astro-integration",
+    "withastro",
+    "llms.txt",
+    "llms-full.txt",
+    "ai-seo",
+    "geo",
+    "aeo",
+    "chatgpt",
+    "claude",
+    "perplexity",
+    "ai-search"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/astro-ai-ready",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/astro-ai-ready.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/astro-ai-ready/issues"
+  },
+  "bin": {
+    "astro-ai-ready": "bin/astro-ai-ready.js"
+  }
+}
